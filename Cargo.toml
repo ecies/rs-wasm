@@ -15,7 +15,7 @@ homepage = "https://ecies.org/rs-wasm/"
 repository = "git+https://github.com/ecies/rs-wasm.git"
 
 [dependencies]
-ecies = { version = "0.2.9", default-features = false, features = ["aes-rust"] }
+ecies = { version = "0.3.0", default-features = false, features = ["aes-rust"] }
 once_cell = { version = "1.21.3", default-features = false, features = ["std"] }
 
 # specify "lazy-static-context" to reduce wasm size
